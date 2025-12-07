@@ -1,0 +1,66 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "title": "Vue Dashboard Pro",
+      "description": "A comprehensive admin dashboard built with Vue 3, featuring real-time analytics, data visualization, and responsive design.",
+      "category": "frontend",
+      "technologies": ["Vue.js", "Tailwind CSS", "Chart.js", "Pinia"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com"
+    },
+    {
+      "id": 2,
+      "title": "E-Commerce Platform",
+      "description": "Full-featured e-commerce frontend with product filtering, cart management, and seamless checkout experience.",
+      "category": "frontend",
+      "technologies": ["Vue.js", "Vuex", "Tailwind CSS", "Stripe"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com"
+    },
+    {
+      "id": 3,
+      "title": "Microservices API Gateway",
+      "description": "Scalable API gateway handling authentication, rate limiting, and request routing across multiple microservices.",
+      "category": "backend",
+      "technologies": ["Spring Boot", "Java", "Redis", "Docker"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com"
+    },
+    {
+      "id": 4,
+      "title": "Inventory Management System",
+      "description": "Enterprise-grade inventory system with real-time stock tracking, automated reordering, and comprehensive reporting.",
+      "category": "backend",
+      "technologies": ["Spring Boot", "PostgreSQL", "Kafka", "Kubernetes"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com"
+    },
+    {
+      "id": 5,
+      "title": "DeFi Lending Protocol",
+      "description": "Decentralized lending platform enabling users to lend and borrow crypto assets with automated interest calculations.",
+      "category": "blockchain",
+      "technologies": ["Solidity", "Hardhat", "Web3.js", "React"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com",
+      "contractAddress": "0x1234...5678"
+    },
+    {
+      "id": 6,
+      "title": "NFT Marketplace",
+      "description": "Full-stack NFT marketplace supporting minting, listing, and trading of digital collectibles with royalty support.",
+      "category": "blockchain",
+      "technologies": ["Solidity", "IPFS", "Ethers.js", "Next.js"],
+      "image": "/placeholder.svg",
+      "github": "https://github.com",
+      "demo": "https://demo.example.com",
+      "contractAddress": "0xabcd...efgh"
+    }
+  ]
+}

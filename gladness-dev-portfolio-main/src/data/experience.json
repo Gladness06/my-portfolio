@@ -1,0 +1,46 @@
+{
+  "experience": [
+    {
+      "id": 1,
+      "company": "TechCorp Global",
+      "role": "Senior Software Developer",
+      "period": "2022 - Present",
+      "description": "Leading development of microservices architecture and mentoring junior developers. Architected scalable solutions serving 1M+ users.",
+      "responsibilities": [
+        "Designed and implemented RESTful APIs using Spring Boot",
+        "Led migration from monolith to microservices architecture",
+        "Mentored team of 5 junior developers",
+        "Implemented CI/CD pipelines reducing deployment time by 60%"
+      ],
+      "technologies": ["Spring Boot", "Java", "Kubernetes", "AWS", "PostgreSQL"]
+    },
+    {
+      "id": 2,
+      "company": "BlockChain Innovations",
+      "role": "Blockchain Developer",
+      "period": "2021 - 2022",
+      "description": "Developed smart contracts and DeFi protocols. Conducted security audits and optimized gas efficiency.",
+      "responsibilities": [
+        "Wrote and deployed smart contracts on Ethereum and Polygon",
+        "Integrated Web3 functionality into frontend applications",
+        "Performed security audits on existing contracts",
+        "Optimized gas consumption by 40%"
+      ],
+      "technologies": ["Solidity", "Hardhat", "Web3.js", "Ethers.js", "React"]
+    },
+    {
+      "id": 3,
+      "company": "Digital Solutions Ltd",
+      "role": "Frontend Developer",
+      "period": "2019 - 2021",
+      "description": "Built responsive web applications and improved user experience through modern frontend technologies.",
+      "responsibilities": [
+        "Developed single-page applications using Vue.js",
+        "Implemented responsive designs with Tailwind CSS",
+        "Collaborated with UX team to improve user flows",
+        "Reduced page load times by 50%"
+      ],
+      "technologies": ["Vue.js", "JavaScript", "Tailwind CSS", "Figma"]
+    }
+  ]
+}
